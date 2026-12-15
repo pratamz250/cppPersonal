@@ -19,23 +19,24 @@ constexpr double PI { acos(-1.0) };
 int solve();
 template <typename T> void printv(const vector<T> &v);
 
-int main(){
+int main(){ // {{{ main
 	fastIO;
 	
 	
 
 	cout << bn;
-}
+} // }}} main
 
 int solve(){
 
 	return 0;
 }
 
-template <typename T> void printv(const vector<T> &v){
+template <typename T> void printv(const vector<T> &v){ // {{{ printv
 	for(const auto &e : v){
 		cout << e << " ";
 	}	
 
 	cout << bn;
-}
+} // }}} printv
+
