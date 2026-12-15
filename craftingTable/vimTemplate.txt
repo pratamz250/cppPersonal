@@ -116,3 +116,17 @@ set norelativenumber
 
 set ts=5
 set sw=5
+
+" ===== Folding C++ =====
+augroup cpp_folding
+	autocmd!
+
+	" Aplicar folding a todos os arquivos C++:
+	autocmd FileType cpp setlocal foldmethod=marker
+	autocmd FileType cpp setlocal foldmarker={{{,}}}
+	autocmd FileType cpp setlocal foldlevel=0
+	autocmd FileType cpp setlocal foldenable
+
+	" Reconhecer nosso template como C++:
+	autocmd BufRead,BufNewFile *cabecalho.txt setlocal filetype=cpp
+augroup END
